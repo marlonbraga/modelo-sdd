@@ -6,7 +6,7 @@ Modelo de repositório para desenvolvimento orientado a especificações (SDD) c
 
 1. Neste repositório, clique em **Use this template** para criar o novo.
 2. Substitua os marcadores `{{PRODUTO}}`, `{{DESCRICAO_CURTA}}` e `{{TECH_LEAD}}`.
-3. Copie o GitHub Project modelo (**Make a copy**) e ligue a cópia ao repositório. O modelo de repositório não copia o quadro.
+3. Copie o [GitHub Project modelo](https://github.com/users/marlonbraga/projects/8) (**Make a copy**) e ligue a cópia ao repositório. O modelo de repositório não copia o quadro.
 4. Proteja a `main`: exigir PR e o check `Compilar e testar`, sem exceção para administradores.
 5. Instale as skills: `npx @tech-leads-club/agent-skills install -s tlc-spec-driven` e as de apoio citadas em `docs/agentes/`.
 6. Ajuste `.github/workflows/ci.yml` à tecnologia do projeto.
